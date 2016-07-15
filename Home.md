@@ -1,0 +1,1 @@
+Trex is a library built for both browser based javascript and server-side nodejs. This library contains 10 different work-in-progress light-weight modules that can be used to develop efficient data driven websites in a matter of hours.
