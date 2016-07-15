@@ -2,7 +2,7 @@ Trex is a library built for both browser based javascript and server-side nodejs
 
 ***
 
-1. trex.isNode: Boolean value to use in multi-platform javascript files.  
+* trex.isNode: Boolean value to use in multi-platform javascript files.  
 ```javascript
 var fun = function () {};
 if(isNode) {
@@ -12,7 +12,7 @@ if(isNode) {
 }
 ```
 
-2. trex.class(): Simliare to prototypejs this is for defining a basic class in javascript/nodejs and provides a base for other modules in the trex library.
+* trex.class(): Simliare to prototypejs this is for defining a basic class in javascript/nodejs and provides a base for other modules in the trex library.
 ```javascript
 var Item = trex.class({
     construct: function (name) {
@@ -23,7 +23,7 @@ var item = new Item('tom');
 //prints "hello tom!"
 ```
 
-3. new trex.Hurdle(callback): Hurdle uses the class definition from trex.class() and provides similiar functionality to a javascript promise, but with one key difference. It is up to the developer to call hurdle.set() and hurdle.complete(), and when all hurdles that have been "set" are "complete" the callback will be run asyncronously.
+* new trex.Hurdle(callback): Hurdle uses the class definition from trex.class() and provides similiar functionality to a javascript promise, but with one key difference. It is up to the developer to call hurdle.set() and hurdle.complete(), and when all hurdles that have been "set" are "complete" the callback will be run asyncronously.
 ```javascript
 var hurdle = new Hurdle();
 var item1,item5;
