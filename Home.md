@@ -51,3 +51,13 @@ var token = cookie.get();
 cookie.value = 'as9p8hapst';
 cookie.set();
 ```
+
+* `trex.safeTimeout`: Built on top of setTimeout, this module uses many small timeouts to 
+```javascript
+var cookie = new Cookie('token');
+//get
+var token = cookie.get();
+//set
+cookie.value = 'as9p8hapst';
+cookie.set();
+```
