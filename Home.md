@@ -56,5 +56,6 @@ cookie.set();
 ```javascript
 var fiveminutes = 1000*60*5;
 tres.safeTimeout.set(function () {
+    //run after 5 minutes
 }, fiveminutes);
 ```
