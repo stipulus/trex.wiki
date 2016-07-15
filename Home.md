@@ -3,9 +3,11 @@ Trex is a library built for both browser based javascript and server-side nodejs
 ***
 
 1. trex.isNode: Boolean value to use in multi-platform javascript files.  
-`var fun = function () {};    
+```javascript
+var fun = function () {};
 if(isNode) {
     process.nextTick(fun);  
 } else {
     setTimeout(fun);
-}`
+}
+```
