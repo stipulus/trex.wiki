@@ -12,7 +12,7 @@ if(isNode) {
 }
 ```
 
-2. trex.class(): Similare to prototypejs this is for defining a basic class in javascript/nodejs and provides a base for other modules in the trex library.
+2. trex.class(): Simliare to prototypejs this is for defining a basic class in javascript/nodejs and provides a base for other modules in the trex library.
 ```javascript
 var Item = trex.class({
     construct: function (name) {
@@ -21,4 +21,23 @@ var Item = trex.class({
 });
 var item = new Item('tom');
 //prints "hello tom!"
+```
+
+3. new trex.Hurdle(callback): Hurdle uses the class definition from trex.class() and provides similiar functionality to a javascript promise, but with one key difference. It is up to the developer to call hurdle.set() and hurdle.complete(), and when all hurdles that have been "set" are "complete" the callback will be run asyncronously.
+```javascript
+var hurdle = new Hurdle();
+var item1,item5;
+hurdle.set();
+$.get('/item/5').then(function (data) {
+    item5 = data;
+    hurdle.complete();
+});
+hurdle.set();
+$.get('/item/1').then(function (data) {
+    item1 = data;
+    hurdle.complete();
+});
+hurdle.then(function () {
+    //runs after both item1 and item5 have been returned
+});
 ```
