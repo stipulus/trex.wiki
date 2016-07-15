@@ -42,7 +42,7 @@ hurdle.then(function () {
 });
 ```
 
-* trex.Cookie('cookie-name'): Cookie is a class that can be used on either nodejs or browser-based javascript to set and retrieve client cookies.
+* new trex.Cookie('cookie-name'): Cookie is a class that can be used on either nodejs or browser-based javascript to set and retrieve client cookies.
 ```javascript
 var cookie = new Cookie('token');
 //get
