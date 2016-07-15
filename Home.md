@@ -52,12 +52,9 @@ cookie.value = 'as9p8hapst';
 cookie.set();
 ```
 
-* `trex.safeTimeout`: Built on top of setTimeout, this module uses many small timeouts to 
+* `trex.safeTimeout`: Built on top of setTimeout, this module uses many short timeouts to make up timeouts set with this tool. This is to try and avoid process blocking in nodejs.
 ```javascript
-var cookie = new Cookie('token');
-//get
-var token = cookie.get();
-//set
-cookie.value = 'as9p8hapst';
-cookie.set();
+var fiveminutes = 1000*60*5;
+tres.safeTimeout.set(function () {
+}, fiveminutes);
 ```
