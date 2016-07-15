@@ -11,3 +11,14 @@ if(isNode) {
     setTimeout(fun);
 }
 ```
+
+2. trex.class(): Similare to prototypejs this is for defining a basic class in javascript/nodejs and provides a base for other modules in the trex library.
+```javascript
+var Item = trex.class({
+    construct: function (name) {
+        console.log('hello '+name+'!');
+    }
+});
+var item = new Item('tom');
+//prints "hello tom!"
+```
